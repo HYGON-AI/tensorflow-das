@@ -26,7 +26,7 @@ TensorFlow 2.13.1 DAS 版本。TensorFlow 2.13.1 的设备代码后端使用 GCV
 ### 1.1 Ubuntu 20.04 / Python 3.11
 
 ```bash
-export IMAGE=harbor.sourcefind.cn:5443/dcu/admin/base/dev:ubuntu20.04-mpi4.0-gcc9.4-cmake3.19-py3.11-mkl2020.4.304
+export IMAGE=harbor.sourcefind.cn:5443/hcu/admin/base/dev:ubuntu20.04-mpi4.0-gcc9.4-cmake3.19-py3.11-mkl2020.4.304
 docker pull "${IMAGE}"
 ```
 
@@ -36,7 +36,7 @@ docker pull "${IMAGE}"
 
 ```bash
 export PYTHON_VERSION=3.11
-export IMAGE="harbor.sourcefind.cn:5443/dcu/admin/base/dev:rockylinux8.6-mpi5.0-gcc10.3-cmake3.29-py${PYTHON_VERSION}-mkl2020.4.304"
+export IMAGE="harbor.sourcefind.cn:5443/hcu/admin/base/dev:rockylinux8.6-mpi5.0-gcc10.3-cmake3.29-py${PYTHON_VERSION}-mkl2020.4.304"
 docker pull "${IMAGE}"
 ```
 
